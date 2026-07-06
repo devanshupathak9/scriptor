@@ -1,2 +1,2 @@
 # scriptor
-Agentic pipeline that turns a structured instructor brief into a teaching-ready class script, using specialized agents to plan, write, and refine content, code, and pacing.
+Scriptor turns a structured instructor brief — topic, agenda, audience split, duration, and content/code ratio — into a teaching-ready class script. Rather than a single-shot LLM call, Scriptor uses a small pipeline of specialized agents (planning, writing, code generation, checkpointing, and critique) to produce a script that reads like a capable instructor's own draft: correctly paced, calibrated to the audience, and structured enough to review or regenerate piece by piece.
